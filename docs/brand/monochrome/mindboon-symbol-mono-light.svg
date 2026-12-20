@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+      
+      <defs>
+        <clipPath id="sym_clip"><circle cx="128" cy="128" r="84"/></clipPath>
+      </defs>
+      <g clip-path="url(#sym_clip)">
+        <rect x="44.000" y="44.000" width="20.000" height="168.000" fill="#EDF5F7"/><rect x="72.000" y="44.000" width="20.000" height="168.000" fill="#EDF5F7"/><rect x="100.000" y="44.000" width="20.000" height="168.000" fill="#EDF5F7"/>
+      </g>
+      <path d="M 128 44 A 84 84 0 0 1 128 212 Z" fill="#EDF5F7"/>
+    
+    </svg>

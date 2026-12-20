@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+      <rect width="1024" height="1024" fill="#162128"/>
+      
+      <defs>
+        <clipPath id="app_clip"><circle cx="512" cy="512" r="300"/></clipPath>
+      </defs>
+      <g clip-path="url(#app_clip)">
+        <rect x="212.000" y="212.000" width="71.429" height="600.000" fill="#33454F"/><rect x="312.000" y="212.000" width="71.429" height="600.000" fill="#58707B"/><rect x="412.000" y="212.000" width="71.429" height="600.000" fill="#82A4B0"/>
+      </g>
+      <path d="M 512 212 A 300 300 0 0 1 512 812 Z" fill="#66A6BC"/>
+    
+    </svg>

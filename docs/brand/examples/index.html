@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mindboon logo reference</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="16x16"
+      media="(prefers-color-scheme: light)"
+      href="../symbol/mindboon-symbol-micro-light.svg"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="16x16"
+      media="(prefers-color-scheme: dark)"
+      href="../symbol/mindboon-symbol-micro-dark.svg"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="24x24"
+      media="(prefers-color-scheme: light)"
+      href="../symbol/mindboon-symbol-small-light.svg"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="24x24"
+      media="(prefers-color-scheme: dark)"
+      href="../symbol/mindboon-symbol-small-dark.svg"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="32x32"
+      media="(prefers-color-scheme: light)"
+      href="../symbol/mindboon-symbol-standard-light.svg"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="32x32"
+      media="(prefers-color-scheme: dark)"
+      href="../symbol/mindboon-symbol-standard-dark.svg"
+    />
+    <link rel="stylesheet" href="logo.css" />
+    <link rel="stylesheet" href="preview.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Mindboon logo reference</h1>
+      <p class="intro">
+        The app's current composition, ready for the landing page.
+      </p>
+      <div class="theme-picker">
+        <label for="theme">Theme</label>
+        <select id="theme">
+          <option value="system">System</option>
+          <option value="light">Ice slate / light</option>
+          <option value="dark">Slate dusk / dark</option>
+        </select>
+      </div>
+
+      <section>
+        <h2>Header logo</h2>
+        <p>
+          20 px wordmark, 30 px symbol box, 7.5 px gap at a 16 px root size.
+        </p>
+        <div class="logo-preview">
+          <a
+            class="app-logo app-logo--compact app-logo--link"
+            href="https://mindboon.com"
+          >
+            <img
+              alt=""
+              class="app-logo__symbol app-logo__symbol--light"
+              src="../symbol/mindboon-symbol-standard-light.svg"
+              width="256"
+              height="256"
+            />
+            <img
+              alt=""
+              class="app-logo__symbol app-logo__symbol--dark"
+              src="../symbol/mindboon-symbol-standard-dark.svg"
+              width="256"
+              height="256"
+            />
+            <span class="app-logo__wordmark">mindboon</span>
+          </a>
+        </div>
+      </section>
+
+      <section>
+        <h2>Standalone logo</h2>
+        <p>32 px wordmark, 48 px symbol box, 12 px gap at a 16 px root size.</p>
+        <div class="logo-preview">
+          <div class="app-logo">
+            <img
+              alt=""
+              class="app-logo__symbol app-logo__symbol--light"
+              src="../symbol/mindboon-symbol-standard-light.svg"
+              width="256"
+              height="256"
+            />
+            <img
+              alt=""
+              class="app-logo__symbol app-logo__symbol--dark"
+              src="../symbol/mindboon-symbol-standard-dark.svg"
+              width="256"
+              height="256"
+            />
+            <span class="app-logo__wordmark">mindboon</span>
+          </div>
+        </div>
+      </section>
+
+      <p class="note">
+        Copy the logo markup and logo.css. The surrounding page and preview.css
+        are only for this reference.
+      </p>
+    </main>
+    <script>
+      document.getElementById('theme').addEventListener('change', (event) => {
+        const theme = event.target.value;
+        if (theme === 'system') {
+          delete document.documentElement.dataset.theme;
+        } else {
+          document.documentElement.dataset.theme = theme;
+        }
+      });
+    </script>
+  </body>
+</html>

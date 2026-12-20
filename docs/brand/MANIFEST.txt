@@ -1,0 +1,44 @@
+Mindboon developer logo package
+
+SOURCE OF TRUTH
+- Web symbols and app icons: public/brand/mindboon-* in the app repository.
+- Logo geometry, typography and theme rules: src/app/AppLogo.tsx,
+  src/styles/app-logo.css, src/styles/app-shell.css and src/styles/tokens.css.
+- README.md: exact copy of docs/LOGO_README.md.
+- primary/ and monochrome/: preserved original outlined brand assets.
+- fonts/: Inter Latin variable WOFF2 from @fontsource-variable/inter,
+  with its original SIL Open Font License.
+- examples/: framework-independent adaptation of the current app logo.
+- LANDING_PAGE_BRIEF.md: private-beta landing-page identity and scope.
+
+The current app composition supersedes original web-symbol exports and guidance.
+Formal outlined lockups and monochrome assets retain their original composition.
+
+FILES
+LANDING_PAGE_BRIEF.md
+MANIFEST.txt
+README.md
+app-icon/mindboon-app-icon-180.png
+app-icon/mindboon-app-icon-192.png
+app-icon/mindboon-app-icon-512.png
+app-icon/mindboon-app-icon-dark.svg
+app-icon/mindboon-app-icon-light.svg
+examples/index.html
+examples/logo.css
+examples/preview.css
+fonts/INTER-LICENSE.txt
+fonts/inter-latin-wght-normal.woff2
+monochrome/mindboon-lockup-mono-dark.svg
+monochrome/mindboon-lockup-mono-light.svg
+monochrome/mindboon-symbol-mono-dark.svg
+monochrome/mindboon-symbol-mono-light.svg
+primary/mindboon-lockup-horizontal-dark.svg
+primary/mindboon-lockup-horizontal-light.svg
+primary/mindboon-lockup-stacked-dark.svg
+primary/mindboon-lockup-stacked-light.svg
+symbol/mindboon-symbol-micro-dark.svg
+symbol/mindboon-symbol-micro-light.svg
+symbol/mindboon-symbol-small-dark.svg
+symbol/mindboon-symbol-small-light.svg
+symbol/mindboon-symbol-standard-dark.svg
+symbol/mindboon-symbol-standard-light.svg

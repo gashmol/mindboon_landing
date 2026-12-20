@@ -1,0 +1,92 @@
+/* Copy this stylesheet together with ../symbol/ and ../fonts/.
+   Adjust URLs if you change the folder structure. */
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../fonts/inter-latin-wght-normal.woff2') format('woff2');
+}
+
+:root {
+  --mindboon-logo-color: #16252c;
+}
+
+:root[data-theme='dark'] {
+  --mindboon-logo-color: #edf5f7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --mindboon-logo-color: #edf5f7;
+  }
+}
+
+.app-logo {
+  font-family: 'Inter Variable', Inter, ui-sans-serif, system-ui, sans-serif;
+  font-synthesis: none;
+  color: var(--mindboon-logo-color);
+}
+
+.app-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375em;
+  font-size: 2rem;
+  cursor: default;
+}
+
+.app-logo__symbol {
+  inline-size: 1.5em;
+  block-size: auto;
+  flex-shrink: 0;
+}
+
+.app-logo__wordmark {
+  font-size: 1em;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+
+.app-logo__symbol--dark {
+  display: none;
+}
+
+:root[data-theme='dark'] .app-logo__symbol--light {
+  display: none;
+}
+
+:root[data-theme='dark'] .app-logo__symbol--dark {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .app-logo__symbol--light {
+    display: none;
+  }
+
+  :root:not([data-theme]) .app-logo__symbol--dark {
+    display: block;
+  }
+}
+
+/* Same uniform scale as the app bar. */
+.app-logo--compact {
+  font-size: 1.25rem;
+}
+
+/* Optional native link treatment. */
+.app-logo--link {
+  display: inline-flex;
+  min-block-size: 44px;
+  border-radius: 12px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.app-logo--link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
